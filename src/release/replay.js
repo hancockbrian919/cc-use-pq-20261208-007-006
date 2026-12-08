@@ -61,6 +61,10 @@ function checkMeasurement(measurement, scenario, manifest) {
   }
 }
 
+export function validateMeasurementEvidence(measurement, scenario, manifest) {
+  checkMeasurement(measurement, scenario, manifest);
+}
+
 export async function readReport(filename) {
   const report = JSON.parse(await fs.readFile(filename, 'utf8'));
   verifyReport(report);
